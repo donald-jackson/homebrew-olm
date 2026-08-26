@@ -2,6 +2,10 @@ class Libolm < Formula
   desc "Implementation of the Double Ratchet cryptographic ratchet"
   homepage "https://gitlab.matrix.org/matrix-org/olm"
   url "https://gitlab.matrix.org/matrix-org/olm/-/archive/3.2.16/olm-3.2.16.tar.gz"
+  # Upstream is an archived project on self-hosted infrastructure. The mirror is a
+  # byte-identical copy of the same tarball, kept so the formula survives that
+  # instance going away.
+  mirror "https://github.com/donald-jackson/homebrew-olm/releases/download/v3.2.16-source/olm-3.2.16.tar.gz"
   sha256 "1e90f9891009965fd064be747616da46b232086fe270b77605ec9bda34272a68"
   license "Apache-2.0"
 
